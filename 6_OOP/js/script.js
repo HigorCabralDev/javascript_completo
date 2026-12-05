@@ -61,7 +61,7 @@ console.log(mySecondObject);
 
 console.log(mySecondObject.a);
 
-console.log(Object.getPrototypeOf(mySecondObject) === myObject)
+console.log(Object.getPrototypeOf(mySecondObject) === myObject);
 
 // 5 - Classes Básicas 
 
@@ -139,3 +139,30 @@ console.log(jeff);
 
 console.log(Object.getPrototypeOf(jeff));
 
+// 10 - Mais sobre classes
+class Caminhao {
+    constructor(eixos, cor){
+        this.eixos = eixos;
+        this.cor = cor;
+    }
+
+    descreverCaminhao (){
+        console.log(`Este caminhão tem ${this.eixos} eixos e é da cor ${this.cor}`);
+    }
+}
+
+const scania = new Caminhao (6, "Vermelha");
+
+console.log(scania);
+
+scania.descreverCaminhao();
+
+Caminhao.motor = 4
+
+const c2 = new Caminhao (4, "Preta");
+
+Caminhao.prototype.motor = 4.0;
+
+const c3 = new Caminhao (6, "Azul");
+
+console.log(c3.motor);
