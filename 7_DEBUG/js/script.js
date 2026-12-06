@@ -51,3 +51,21 @@ debugger;
 if (c > 5) {
   c = 25;
 }
+
+// 4 - Tratamentos de dados
+function checkNumber(n) {
+  const result = Number(n);
+
+  if (Number.isNaN(result)) {
+    console.log("Valor incorreto!");
+    return;
+  }
+
+  console.log("Valor Corretor");
+  return result;
+}
+
+checkNumber(5);
+checkNumber("10");
+checkNumber({});
+checkNumber("teste");
