@@ -184,3 +184,26 @@ Humano.prototype.idade = "Não definida";
 console.log(higor.idade);
 
 console.log(Humano.prototype.idade);
+
+// 12 -  Symbols 
+class Aviao {
+    constructor (marca, turbina){
+        this.marca = marca;
+        this.turbina = turbina;
+    }
+}
+
+const asas = Symbol();
+const pilotos = Symbol();
+
+Aviao.prototype[asas] = 2;
+
+Aviao.prototype[pilotos] = 3;
+
+const boeing = new Aviao ("Boeing", 10);
+
+console.log(boeing);
+
+console.log(boeing[asas]);
+
+console.log(boeing[pilotos]);
