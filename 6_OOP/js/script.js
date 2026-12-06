@@ -207,3 +207,31 @@ console.log(boeing);
 console.log(boeing[asas]);
 
 console.log(boeing[pilotos]);
+
+// 13 - Getters and Setters
+class Post{
+    constructor(titulo,descricao,tags){
+        this.titulo = titulo;
+        this.descricao = descricao;
+        this.tags = tags;
+    }
+
+    get exibirTitulo(){
+        return `Você está lendo: ${this.titulo}`;
+    }
+
+    set adicionarTags(tags){
+        const tagsArrays = tags.split(", ")
+        this.tags = tagsArrays;
+    }
+}
+
+const myPost = new Post("Algum post", "É um post de programação ")
+
+console.log(myPost);
+
+
+myPost.adicionarTags = "Programação", "JavaScript", "JS";
+
+console.log(myPost)
+
