@@ -166,3 +166,21 @@ Caminhao.prototype.motor = 4.0;
 const c3 = new Caminhao (6, "Azul");
 
 console.log(c3.motor);
+
+// 11 - Overrides
+class Humano {
+    constructor(nome, idade){
+        this.nome = nome;
+        this.idade = idade;
+    }
+}
+
+const higor = new Humano ("Higor", 21);
+
+console.log(higor);
+
+Humano.prototype.idade = "Não definida";
+
+console.log(higor.idade);
+
+console.log(Humano.prototype.idade);
