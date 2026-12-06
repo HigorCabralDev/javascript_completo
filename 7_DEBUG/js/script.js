@@ -96,3 +96,16 @@ try {
 } finally {
   console.log("O código foi executado!");
 }
+
+// 8 - Assertion
+function checkArry(arr) {
+  if (arr.length === 0) {
+    throw new Erro("O array precisa ter elementos");
+  } else {
+    console.log(`O arry tem ${arr.length} elementos`);
+  }
+}
+
+// checkArry([]);
+
+checkArry([1, 2, 3]);
