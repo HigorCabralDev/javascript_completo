@@ -1,4 +1,10 @@
 // 1 - Strict
 "user strict";
 
-opa = "teste";
+// opa = "Teste";
+
+const opa = "teste";
+
+// const undefined = 10;
+
+// delete [].length;
