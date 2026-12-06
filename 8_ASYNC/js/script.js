@@ -30,3 +30,12 @@ promessa
   .then((vaule) => console.log(`Agora é ${vaule}`));
 
 console.log("Outro código");
+
+// 4 - Falha na Promises
+Promise.resolve(4 * "asd")
+  .then((n) => {
+    if (Number.isNaN(n)) {
+      throw new Error("valores inválidos");
+    }
+  })
+  .catch((error) => console.log(`Um erro ocorreu: ${error}`));
