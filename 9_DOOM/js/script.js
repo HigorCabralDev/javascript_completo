@@ -83,11 +83,13 @@ console.log(footer.offsetHeight);
 console.log(footer.clientWidth);
 console.log(footer.clientHeight);
 
+//  12 - Posição do elemento
+const product1 = product[0];
+
+console.log(product1.getBoundingClientRect());
+
 // 13 - Css com JS
 mainContainer.style.color = "red";
-
 mainContainer.style.backgroundColor = "#127312";
-
 mainContainer.style.paddingBottom = "19px";
-
 mainContainer.style.marginBottom = "17px";
