@@ -81,3 +81,14 @@ const p3 = new Promise((resolve, reject) => {
 });
 
 Promise.all([p1, p2, p3]).then((values) => console.log(values));
+
+// 7 - ASYNC Functions
+async function somarComDelay(a, b) {
+  return a + b;
+}
+
+somarComDelay(2, 4).then((value) => {
+  console.log(`O valor da soma é: ${value}`);
+});
+
+console.log("Teste async");
