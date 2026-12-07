@@ -1,4 +1,4 @@
-// Movendo - se pelo DOOM
+// 1- Movendo - se pelo DOOM
 console.log(document.body);
 
 console.log(document.body.childNodes[1]);
