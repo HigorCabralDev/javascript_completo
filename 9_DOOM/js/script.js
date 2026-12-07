@@ -79,3 +79,6 @@ const footer = document.querySelector("footer");
 
 console.log(footer.offsetWidth);
 console.log(footer.offsetHeight);
+
+console.log(footer.clientWidth);
+console.log(footer.clientHeight);
