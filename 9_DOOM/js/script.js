@@ -30,3 +30,10 @@ console.log(produtsQuery);
 const mainContainer = document.querySelector("#main-container");
 
 console.log(mainContainer);
+
+// 6 - insertBefore
+const p = document.createElement("p");
+
+const hearder = title.parentElement;
+
+hearder.insertBefore(p, title);
