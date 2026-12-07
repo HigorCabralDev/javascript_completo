@@ -65,7 +65,6 @@ console.log(h3);
 
 mainContainer.appendChild(h3);
 
-
 // 10 -Trabalhando com atributos
 const firstLink = navLinks.querySelector("a");
 console.log(firstLink);
@@ -74,3 +73,9 @@ firstLink.setAttribute("href", "https://www.google.com");
 console.log(firstLink.getAttribute("href"));
 
 firstLink.setAttribute("target", "_blank");
+
+// 11 - Altura e Largura
+const footer = document.querySelector("footer");
+
+console.log(footer.offsetWidth);
+console.log(footer.offsetHeight);
