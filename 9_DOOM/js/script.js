@@ -16,3 +16,9 @@ console.log(listItens);
 const title = document.getElementById("title");
 
 console.log(title);
+
+// 4 - Selecionando elemento por classe
+const product = document.getElementsByClassName("product");
+
+console.log(product);
+
