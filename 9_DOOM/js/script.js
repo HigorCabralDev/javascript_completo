@@ -22,3 +22,11 @@ const product = document.getElementsByClassName("product");
 
 console.log(product);
 
+// 5 - Selecionando elementos por Css
+const produtsQuery = document.querySelectorAll(".product");
+
+console.log(produtsQuery);
+
+const mainContainer = document.querySelector("#main-container");
+
+console.log(mainContainer);
