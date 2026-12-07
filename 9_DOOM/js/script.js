@@ -44,3 +44,10 @@ const navLinks = document.querySelector("ul");
 const li = document.createElement("li");
 
 navLinks.appendChild(li);
+
+/  8 - replaceChild
+const h2 = document.createElement("h2");
+
+h2.textContent = "Meu novo título!";
+
+hearder.replaceChild(h2, title);
