@@ -37,3 +37,10 @@ const p = document.createElement("p");
 const hearder = title.parentElement;
 
 hearder.insertBefore(p, title);
+
+// 7 - appendChild
+const navLinks = document.querySelector("ul");
+
+const li = document.createElement("li");
+
+navLinks.appendChild(li);
