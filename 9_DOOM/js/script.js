@@ -93,3 +93,8 @@ mainContainer.style.color = "red";
 mainContainer.style.backgroundColor = "#127312";
 mainContainer.style.paddingBottom = "19px";
 mainContainer.style.marginBottom = "17px";
+
+// 14 - Alterando estilos de varios elementos
+for (const li of listItens) {
+  li.style.backgroundColor = "red";
+}
