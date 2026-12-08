@@ -86,6 +86,17 @@ document.addEventListener("mousemove", (e) => {
 // 9 - Evento de scroll
 window.addEventListener("scroll", (e) => {
   if (window.pageYOffset > 200) {
-    console.log("Passamos de 200px!");
+    console.log("Passamos de 200px");
   }
+});
+
+// 10 - Evento de focus/blur
+const input = document.querySelector("#my-input");
+
+input.addEventListener("focus", (e) => {
+  console.log("Entrou no input");
+});
+
+input.addEventListener("blur", (e) => {
+  console.log("Saiu no input");
 });
