@@ -76,3 +76,9 @@ mouseEvents.addEventListener("mouseup", (e) => {
 mouseEvents.addEventListener("dblclick", (e) => {
   console.log("Clique duplo");
 });
+
+//  8 - Movimento do mouse
+document.addEventListener("mousemove", (e) => {
+  console.log(`No eixo X: ${e.x}`);
+  console.log(`No eixo Y: ${e.y}`);
+});
