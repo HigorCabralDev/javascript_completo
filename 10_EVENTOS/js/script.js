@@ -79,6 +79,13 @@ mouseEvents.addEventListener("dblclick", (e) => {
 
 //  8 - Movimento do mouse
 document.addEventListener("mousemove", (e) => {
-  console.log(`No eixo X: ${e.x}`);
-  console.log(`No eixo Y: ${e.y}`);
+  //   console.log(`No eixo X: ${e.x}`);
+  //   console.log(`No eixo Y: ${e.y}`);
+});
+
+// 9 - Evento de scroll
+window.addEventListener("scroll", (e) => {
+  if (window.pageYOffset > 200) {
+    console.log("Passamos de 200px!");
+  }
 });
