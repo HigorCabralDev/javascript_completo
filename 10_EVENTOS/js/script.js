@@ -30,3 +30,16 @@ myTitle.addEventListener("click", (event) => {
   console.log(event.pointerType);
   console.log(event.target);
 });
+
+// 4 - Propagação
+const btnContainer = document.querySelector("#btn-container");
+const btnInsiderContainer = document.querySelector("#div-btn");
+
+btnContainer.addEventListener("click", () => {
+  console.log("Evento 1");
+});
+
+btnInsiderContainer.addEventListener("click", (e) => {
+  e.stopPropagation();
+  console.log("Evento 2");
+});
