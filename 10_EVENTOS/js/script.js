@@ -43,3 +43,21 @@ btnInsiderContainer.addEventListener("click", (e) => {
   e.stopPropagation();
   console.log("Evento 2");
 });
+
+// 5 - Removendo padrão
+const a = document.querySelector("a");
+
+a.addEventListener("click", (e) => {
+  e.preventDefault();
+
+  console.log("Não alterou a página");
+});
+
+// 6 - Eventos de tecla
+document.addEventListener("keyup", (e) => {
+  console.log(`Soltou a tecla ${e.key}`);
+});
+
+document.addEventListener("keydown", (e) => {
+  console.log(`Apertou a tecla ${e.key}`);
+});
