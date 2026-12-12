@@ -68,3 +68,26 @@ const user = {
 
 user.sayUserName();
 user.sayUserNameArrow();
+
+// 3 - Filter
+const arr = [1, 2, 3, 4, 5, 6];
+
+const highNumbers = arr.filter((n) => {
+  if (n > 3) {
+    return n;
+  }
+});
+
+console.log(highNumbers);
+
+const users = [
+  { name: "Felipe", available: true },
+  { name: "Maria", available: false },
+  { name: "Matheus", available: true },
+  { name: "João", available: false },
+  { name: "Ana", available: true },
+];
+
+const availableUsers = users.filter((user) => user.available);
+
+console.log(availableUsers);
