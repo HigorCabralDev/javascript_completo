@@ -154,3 +154,22 @@ const otherInfo = { km: 100000, price: 49.0 };
 const car = { ...carName, ...carBrand, ...otherInfo };
 console.log(car);
 
+//  8 - Classes
+class product {
+  constructor(name, price) {
+    this.name = name;
+    this.price = price;
+  }
+
+  productWhithDiscount(discount) {
+    return this.price * ((100 - discount) / 100);
+  }
+}
+
+const shirt = new product("Camisa gola V", 20);
+
+console.log(shirt);
+
+console.log(shirt.productWhithDiscount(10));
+console.log(shirt.productWhithDiscount(15));
+
