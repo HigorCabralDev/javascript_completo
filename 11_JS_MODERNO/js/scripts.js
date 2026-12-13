@@ -113,3 +113,24 @@ const userName = "Higor";
 const age = 21;
 
 console.log(`O nome do usuário é ${userName} e ele tem ${age} anos`);
+
+// 6 - Destructuring
+const fruits = ["Maçã", "Mamão", "Laranja"];
+
+const [f1, f2, f3] = fruits;
+
+console.log(f2, f1);
+
+const productDetails = {
+  name: "Mouse",
+  price: 39.99,
+  category: "Periférico",
+  color: "Vermelha",
+};
+
+const { name: productName, price, category, color } = productDetails;
+
+console.log(
+  `O nome do produto é ${productName}, ele custa R$${price} e é da cor ${color}`
+);
+
