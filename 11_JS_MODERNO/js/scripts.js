@@ -108,3 +108,8 @@ products.map((product) => {
 
 console.log(products);
 
+//  5 - Template literals
+const userName = "Higor";
+const age = 21;
+
+console.log(`O nome do usuário é ${userName} e ele tem ${age} anos`);
